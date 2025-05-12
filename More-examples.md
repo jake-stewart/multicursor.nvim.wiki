@@ -1,5 +1,3 @@
-### More examples
-
 If you use the cursor API to create something cool, open an issue and I will put it here for others to use.
 
 ## sticky cursor
